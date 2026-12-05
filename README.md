@@ -1,51 +1,41 @@
 # 👋 Hi, I'm Raja Sekhar Avatala (@A-Raja)
 
-**Software Engineer at TCS** | Full-Stack & Cloud Systems | Real-Time Distributed Architectures  
+**AI Systems & Distributed Infrastructure Builder** | Autonomous Multimodal Agents, Multi-GPU Quant Engines & Real-Time WebSockets  
 📍 India &nbsp;|&nbsp; ✉️ [avatalarajasekhar@gmail.com](mailto:avatalarajasekhar@gmail.com) &nbsp;|&nbsp; 📱 +91 8886189710
 
 ---
 
-### 🚀 Featured Production Engineering Projects
+### 🚀 Flagship Open-Source AI & Grok Projects
 
-#### 1. [IndiaChat — High-Concurrency Real-Time Community & Social Platform](http://152.70.74.91/)
-> **[👉 Click Here to Launch Live Application](http://152.70.74.91/)** &nbsp;*(Deployed & Live on Oracle Cloud Linux)*
+#### 1. [`grok-cinema-studio`](https://github.com/A-Raja/grok-cinema-studio) — Autonomous 4K AI Film Production Pipeline
+Multi-gate autonomous animation & film studio combining **xAI Grok Director (`grok-3`)** for self-healing screenplay generation, **Grok Vision (`grok-2-vision-1212`)** for 4-frame contact-sheet take selection, a deterministic **5-Layer Visual Consistency Validator**, audio-first TTS synchronization, and **Real-CUGAN + AMD FidelityFX CAS 4K Mastering**.
 
-A scalable, low-latency, real-time messaging and community platform built from scratch with custom bidirectional WebSocket protocols, fraud-prevention hardware fingerprinting, and zero external database latency overhead.
+#### 2. [`grok-quant-catalyst-engine`](https://github.com/A-Raja/grok-quant-catalyst-engine) — Financial Filing, IPO Forensics & Live Catalyst Engine
+> **[👉 Live Quant Platform](https://stocks.ramethi.com/)** &nbsp;*(Production Deployment with SSL)*
 
-* **Key Engineering Highlights & Architectural Solutions**:
-  * **Real-Time Bidirectional Event Streaming**: Low-latency Socket.IO engine managing multi-room broadcasting, active presence tracking, individual private conversations, and typing indicators.
-  * **Anti-Fraud & Anti-Clone Security (Hardware Fingerprinting)**: Designed a client-side **Canvas 2D subpixel renderer + WebGL unmasked GPU** fingerprinting engine that detects and blocks unauthorized multi-account creation across Incognito/Private tabs on the same machine.
-  * **Traffic Shaping & DDoS/Spam Protection**: Implemented a **Token-Bucket burst limiter** (3-burst allowance with continuous refill) and millisecond message spacing to prevent chat flooding.
-  * **Ephemeral Storage Management**: Developed an automated 5-minute file self-destruction sweeper for photos, voice notes, and videos, keeping cloud server disk usage permanently lean.
-  * **Zero-Asset Audio Synthesizer**: Client-side Web Audio API audio frequency ramp generator for notification pings without external sound asset network requests.
-  * **Cloud Infrastructure**: Deployed on an **Oracle Cloud Infrastructure (OCI) ARM64 Linux VM**, reverse-proxied with **Nginx**, and supervised via **PM2** with systemd auto-restart.
+Quantitative fundamental forensics & breaking catalyst engine powered by **xAI Grok (`grok-3` + Live Search)**, deterministic **Order-Book & Debt-Wipeout Valuation Math**, strict **Anti-Hallucination Numeric Price Guardrails**, and **Modal Multi-GPU (`vLLM` on Nvidia A10G/L4)** batch inference.
 
-* **Tech Stack**:
-  `Node.js` &bull; `Express` &bull; `Socket.IO` &bull; `JavaScript (ES6+)` &bull; `WebGL & Canvas APIs` &bull; `Web Audio API` &bull; `Tailwind CSS` &bull; `Nginx` &bull; `PM2` &bull; `Oracle Cloud (OCI)`
+#### 3. [`grok-ml-master-map`](https://github.com/A-Raja/grok-ml-master-map) — Interactive ML, Deep Learning & Data Engineering Knowledge Graph
+> **[👉 Launch Interactive App (GitHub Pages)](https://a-raja.github.io/grok-ml-master-map/)**
 
----
+Self-contained visual ML/DL/GenAI educational platform featuring **63 interactive HTML cheatsheets**, companion Jupyter Notebooks, KaTeX mathematical derivations, a CLI chapter generator, and an embedded **⚡ Ask Grok AI Tutor (`grok-3-mini`)**.
 
-#### 2. [Quantitative Stock Analytics & Trading Platform](https://stocks.ramethi.com/)
-> **[👉 Click Here to Launch Stock Platform](https://stocks.ramethi.com/)** &nbsp;*(Live on production domain with SSL)*
+#### 4. [`grok-sql-evidence-agent`](https://github.com/A-Raja/grok-sql-evidence-agent) — 100% Zero-Dependency Cloud SQL & Screenshot Evidence Agent
+Pure **Python Standard Library + Windows Native Win32/GDI32** automation tool (zero `pip` dependencies) featuring a raw RFC 6455 WebSocket Chrome DevTools Protocol client, native multi-monitor PNG capture, pure-stdlib OOXML `.xlsx` report generation, and a stdlib **Grok SQL Copilot**.
 
-An algorithmic stock market analytics platform designed for real-time market data evaluation, quantitative financial modeling, and high-throughput time-series visualization.
+#### 5. [`grok-realtime-community-chat`](https://github.com/A-Raja/grok-realtime-community-chat) — High-Concurrency Socket.IO Platform + `@grok` AI Moderation
+> **[👉 Launch Live Platform](http://152.70.74.91/)** &nbsp;*(Deployed & Live on Oracle Cloud Linux)*
 
-* **Key Engineering Highlights**:
-  * Financial data aggregation pipeline and algorithmic screening.
-  * Low-latency API response times with secure authentication and session management.
-  * Monitored and hosted on Oracle Cloud Linux with production Nginx reverse proxy routing.
-
-* **Tech Stack**:
-  `Python` &bull; `FastAPI / Uvicorn` &bull; `Time-Series Analytics` &bull; `Nginx Reverse Proxy` &bull; `Linux (Ubuntu)`
+Low-latency real-time messaging platform engineered with **Canvas 2D + WebGL hardware anti-bot fingerprinting**, **Token-Bucket burst rate limiting**, an **ephemeral 5-minute self-destruct media sweeper**, atomic async state persistence, and a live **`@grok` room assistant & auto-moderation shield (`grok-3-mini`)**.
 
 ---
 
-### 🛠️ Technical Skills & Core Competencies
+### 🛠️ Technical Stack & Core Competencies
 
-* **Languages**: JavaScript (ES6+), Python, HTML5, CSS3, SQL
-* **Backend & Real-Time**: Node.js, Express, Socket.IO, WebSockets, FastAPI, RESTful APIs
-* **Cloud & DevOps**: Oracle Cloud Infrastructure (OCI), Nginx Reverse Proxy, Linux (Ubuntu ARM64), PM2 Process Management, Git / GitHub
-* **System Design & Security**: Anti-Bot Hardware Fingerprinting (Canvas/WebGL), Token-Bucket Rate Limiting, Ephemeral Storage Lifecycle, Traffic Throttling
+* **AI Systems & LLMs**: xAI Grok API (`grok-3`, `grok-3-mini`, `grok-2-vision-1212`), vLLM, Modal Multi-GPU Batch Inference, Multimodal Agent Pipelines, Anti-Hallucination Guardrails
+* **Backend & Distributed Systems**: Python, FastAPI, Node.js, Express, Socket.IO, Raw WebSocket CDP, Token-Bucket Rate Limiting
+* **Data & Quantitative Engineering**: AWS Athena, Financial RHP/NLP Forensics, Time-Series Analytics, SQL Automation
+* **Cloud & Infrastructure**: Oracle Cloud Infrastructure (OCI ARM64 Linux), Nginx Reverse Proxy, PM2, Git / GitHub Actions
 
 ---
 
