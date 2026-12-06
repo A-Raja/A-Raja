@@ -1,68 +1,67 @@
 # 👋 Hi, I'm Raja Sekhar Avatala (@A-Raja)
 
-**AI Systems & Distributed Infrastructure Builder** | Autonomous Multimodal Pipelines, ML Knowledge Systems & Real-Time WebSockets  
-📍 India &nbsp;|&nbsp; ✉️ [avatalarajasekhar@gmail.com](mailto:avatalarajasekhar@gmail.com) &nbsp;|&nbsp; 📱 +91 8886189710
+**AI Systems, FinTech/PropTech & Distributed Infrastructure Builder** | Multimodal AI Pipelines, Grounded Structured Extraction, Cross-Platform Mobile & Real-Time WebSockets  
+📍 India &nbsp;|&nbsp; ✉️ [avatalarajasekhar@gmail.com](mailto:avatalarajasekhar@gmail.com) &nbsp;|&nbsp; 𝕏 [@RajaForge](https://x.com/RajaForge)
+
+> 🌐 **Explore Live Visual Showcases (Zero Login &mdash; Multi-Page UI Screenshots + Architecture):**  
+> 🏢 **[PG Admin & Tenant Suite](https://a-raja.github.io/pg-admin-suite/)** &nbsp;&bull;&nbsp; 📈 **[Quant Catalyst](https://a-raja.github.io/quant-catalyst/)** &nbsp;&bull;&nbsp; 🎬 **[CineFlow 1080p AI Film](https://a-raja.github.io/cineflow-ai-studio/)** &nbsp;&bull;&nbsp; 🧠 **[ML / DE / AWS 5-Portal Suite](https://a-raja.github.io/ml-master-map/)** &nbsp;&bull;&nbsp; 💬 **[Pulse Live Chat](https://a-raja.github.io/pulse-realtime-chat/)** &nbsp;&bull;&nbsp; 🗄️ **[Zero-Dep SQL Agent](https://a-raja.github.io/zero-dep-sql-agent/)**
 
 ---
 
-### 🎬 Featured Autonomous AI Short Film — *Pip: The Ant and the Grasshopper* (Original English 1080p)
+## 1. 🏢 Flagship Commercial Ecosystem — Ramethi PG Admin & Tenant Mobile Suite
+> 🌐 **[Explore Full 8-Screen UI Walkthrough & How It Works](https://a-raja.github.io/pg-admin-suite/)** &nbsp;|&nbsp; *(Source repositories strictly private — commercial production release)*
 
-> 👉 **[▶️ Stream Full Movie in Browser (2m 26s • 1080p HD + Audio)](https://a-raja.github.io/cineflow-ai-studio/)** &nbsp;|&nbsp; **[📂 View MP4 in GitHub Folder](https://github.com/A-Raja/cineflow-ai-studio/tree/main/media)**
+[![PG Owner 6-Tab Control Center](https://raw.githubusercontent.com/A-Raja/pg-admin-suite/main/docs/screenshots/02_owner_dashboard_overview.png)](https://a-raja.github.io/pg-admin-suite/)
+
+* **What It Does:** Dual cross-platform **Flutter 3.7 + Firebase Gen-2** apps unifying Paying Guest (PG) & Co-Living operations: Multi-Property Portfolio + GPS Map, Zero-Trust QR Tenant Onboarding (owner assigns room, rent & cycle terms), Instant Vacant Bed Matrix, Nightly Cloud Tasks Rent Engine (`dailyRentGenerator`), Zero-Fee Manual Entry & Direct-to-Owner **Cashfree Easy-Split** UPI checkout, **SHA-256 Policy Diff** audit logging, Automated PDF Receipts, Weekly Food Menus, Maintenance Grievances, and **7-Language Indian Vernacular AI** (`EN, HI, TE, TA, KN, MR, BN`).
+* **How It Works:** ~70 Python 3.11 Cloud Functions own all balances (`rentDues`) inside atomic Firestore transactions (`onPaymentCreated`) with `paymentIdempotencyKey` guards and automated `Codemagic` Android/iOS builds. **[See all 8 screenshots & architecture &rarr;](https://a-raja.github.io/pg-admin-suite/)**
+
+---
+
+## 2. 📈 Quant Catalyst — Multi-Modal Filing Forensics & Grounded Intelligence
+> 🌐 **[Explore Visual Case Study & 4-Screen Console Walkthrough](https://a-raja.github.io/quant-catalyst/)** &nbsp;|&nbsp; *(Proprietary alpha strategies remain private)*
+
+[![Quant Catalyst Scanner](https://raw.githubusercontent.com/A-Raja/quant-catalyst/main/docs/images/01_catalyst_scanner_feed.png)](https://a-raja.github.io/quant-catalyst/)
+
+* **What It Does:** Ingests high-volume corporate exchange filings & 400-page IPO prospectuses (RHP Order-Book & Objects-of-Issue forensics), drops ~89% procedural noise deterministically, extracts strict JSON schemas via **`grok-4.7`**, and runs a zero-dependency deterministic **Numeric Grounding Firewall** (`verify_numbers_grounded_in_text`) that blocks 100% of LLM hallucinations before hitting multi-GPU batch queues. **[See all 4 screens & architecture &rarr;](https://a-raja.github.io/quant-catalyst/)**
+
+---
+
+## 3. 🎬 CineFlow AI Studio — Autonomous 5-Gate 1080p/4K AI Film Pipeline
+> 🌐 **[Stream Full 2m 26s English Film + Pipeline Tour](https://a-raja.github.io/cineflow-ai-studio/)** &nbsp;|&nbsp; 𝕏 **[Watch Pinned HD Movie Post on X (`@RajaForge`)](https://x.com/RajaForge/status/2129643084875276293)**
 
 [![Watch Pip: The Ant and the Grasshopper (1080p HD)](https://raw.githubusercontent.com/A-Raja/cineflow-ai-studio/main/docs/images/pip_movie_preview.gif)](https://a-raja.github.io/cineflow-ai-studio/)
 
-*Produced via [`cineflow-ai-studio`](https://github.com/A-Raja/cineflow-ai-studio): 5-stage autonomous animation pipeline with single-subject character locking, seasonal master set plates, audio-first narration pacing, Grok 4.7 Vision contact-sheet QA, and neural upscaling.*
+* **What It Does & How It Works:** Automated 5-Gate animation pipeline enforcing single-subject character locking (*Pip*, *Fiddle*, *Golden Grain*), empty Summer &harr; Winter seasonal master set geometry locks, audio-first narration cadence alignment, **`grok-4.7` Multimodal Vision QA** contact-sheet critic rejection, and Real-CUGAN upscaling into **16:9 Cinema** + **9:16 Vertical Shorts**. **[Watch full film & inspect Gate visuals &rarr;](https://a-raja.github.io/cineflow-ai-studio/)**
 
 ---
 
-### 🌐 Live Interactive Web Portals (GitHub Pages — Open Access, No Login)
+## 4. 🧠 Interactive ML, GenAI, Data Engineering & AWS 5-Portal Learning Suite
+> 🌐 **[Open ML Master Map (v35) + Embedded ⚡ Ask Grok AI Tutor (`grok-4.3`)](https://a-raja.github.io/ml-master-map/)** &nbsp;|&nbsp; **[5-Portal Visual Tour](https://a-raja.github.io/ml-master-map/showcase/)**
 
-| Interactive Portal | Live URL | Scope |
+| Interactive Live Portal | Live GitHub Pages URL | Engineering Scope |
 | :--- | :--- | :--- |
-| **Machine Learning Master Map (v35)** | **[a-raja.github.io/ml-master-map/](https://a-raja.github.io/ml-master-map/)** | Interactive ML/DL/Math Knowledge Graph + AI Tutor |
-| **Data Engineering Master Syllabus** | **[a-raja.github.io/ml-master-map/de-syllabus/](https://a-raja.github.io/ml-master-map/de-syllabus/)** | 19 Parts • 60 Sections • 53+ Visual Diagrams |
-| **GenAI, LLMs & AI Agents Syllabus** | **[a-raja.github.io/ml-master-map/genai-syllabus/](https://a-raja.github.io/ml-master-map/genai-syllabus/)** | Transformers, RAG, Agents & Evaluation |
-| **AWS Data Engineering Console Simulator** | **[a-raja.github.io/ml-master-map/aws-console-guide/](https://a-raja.github.io/ml-master-map/aws-console-guide/)** | Interactive 16-Service Cloud Architecture Guide |
-| **Enterprise DE Production Projects Hub** | **[a-raja.github.io/ml-master-map/de-projects/](https://a-raja.github.io/ml-master-map/de-projects/)** | Clickstream, FinTech CDC, Lakehouse & Data Quality |
-| **CineFlow Streaming Screening Room** | **[a-raja.github.io/cineflow-ai-studio/](https://a-raja.github.io/cineflow-ai-studio/)** | 1080p HD Autonomous AI Film Screening Player |
-| **Pulse Real-Time Community Platform** | **[Live Deployment](http://152.70.74.91/)** | Production Socket.IO Chat on Oracle Cloud Linux |
+| **Machine Learning Master Map (v35)** | **[a-raja.github.io/ml-master-map/](https://a-raja.github.io/ml-master-map/)** | Interactive 9 MB ML/DL/Math Graph + Ask Grok Tutor |
+| **Data Engineering Master Syllabus** | **[a-raja.github.io/ml-master-map/de-syllabus/](https://a-raja.github.io/ml-master-map/de-syllabus/)** | 19 Parts &bull; 60 Sections &bull; 53+ Visual Diagrams |
+| **GenAI, LLMs & AI Agents Syllabus** | **[a-raja.github.io/ml-master-map/genai-syllabus/](https://a-raja.github.io/ml-master-map/genai-syllabus/)** | Transformers, RAG, Agents & Guardrail Eval |
+| **AWS DE Console Simulator** | **[a-raja.github.io/ml-master-map/aws-console-guide/](https://a-raja.github.io/ml-master-map/aws-console-guide/)** | Interactive 16-Service Cloud Architecture Lab |
+| **Enterprise DE Projects Hub** | **[a-raja.github.io/ml-master-map/de-projects/](https://a-raja.github.io/ml-master-map/de-projects/)** | FinTech CDC, Medallion Lakehouse, Clickstream & DQ |
 
 ---
 
-### 🚀 Flagship Engineering Repositories
+## 5. 💬 Pulse Realtime Chat — Live Oracle Cloud Socket.IO & `@grok` Platform
+> 🌐 **[Visual Case Study](https://a-raja.github.io/pulse-realtime-chat/)** &nbsp;|&nbsp; 🚀 **[Launch Live App (`http://152.70.74.91/`)](http://152.70.74.91/)**
 
-#### 1. [`cineflow-ai-studio`](https://github.com/A-Raja/cineflow-ai-studio) — Autonomous AI Film Studio Showcase & Vision QA SDK
-Hosts the full 1080p English short film ([`media/`](https://github.com/A-Raja/cineflow-ai-studio/tree/main/media)), multi-aspect visual showcases, and an open-source **`grok-4.7` Multimodal Vision QA SDK** for automated multi-take frame evaluation.
-
-#### 2. [`ml-master-map`](https://github.com/A-Raja/ml-master-map) — Interactive ML, GenAI & Data Engineering Knowledge Suite
-Self-contained visual educational suite hosting **5 interactive web portals** on GitHub Pages, **63 HTML cheatsheets**, companion Jupyter Notebooks, KaTeX mathematical derivations, a `grok-4.7` CLI chapter generator, and an embedded **⚡ Ask Grok AI Tutor (`grok-4.3`)**.
-
-#### 3. [`grok-grounding-sdk`](https://github.com/A-Raja/grok-grounding-sdk) — Deterministic Numeric Verification for Structured LLM Outputs
-Zero-dependency Python stdlib SDK for **`grok-4.7` structured JSON extraction** paired with deterministic source-text numeric grounding verification (includes sanitized document-verification console preview). *(Proprietary quantitative models remain strictly private.)*
-
-#### 4. [`zero-dep-sql-agent`](https://github.com/A-Raja/zero-dep-sql-agent) — Zero-Dependency Cloud SQL Evidence Showcase & Testgen SDK
-Enterprise cloud SQL evidence capture showcase displaying live captured execution screenshots alongside a zero-dependency Python stdlib **`grok-4.3` SQL Test-Case Generator**.
-
-#### 5. [`pulse-realtime-chat`](https://github.com/A-Raja/pulse-realtime-chat) — High-Concurrency Socket.IO Showcase & `@grok` Middleware
-Architecture showcase for a low-latency real-time messaging platform alongside open-source **`grok-4.3` Socket.IO room assistant & moderation middleware**.
+* **How It Works:** Zero-signup distributed chat running on Oracle Cloud Linux + Nginx + PM2 + Socket.IO, protected by WebGL/Canvas hardware anti-bot fingerprinting, token-bucket rate limiting, atomic rename-swap state persistence, ephemeral media cleanup, and **`grok-4.3`** `@grok` room AI & moderation middleware.
 
 ---
 
-### 📱 Production Mobile Suite (Private Commercial Release)
-* **Ramethi PG Management Ecosystem (Owner Admin + Tenant iOS/Android Apps)**
-  * Cross-platform **Flutter 3.x + Firebase** suite (`Auth`, `Cloud Firestore`, `Cloud Functions`, `FCM` push notifications, `QR` room onboarding, `PDF` rent receipt generation, role-based security rules, and automated **Codemagic** iOS/Android CI/CD). Source repositories remain private for commercial IP protection.
+## 6. 🗄️ Zero-Dep SQL Agent — Air-Gapped Cloud SQL Evidence & Testgen Suite
+> 🌐 **[Visual Case Study & Live Captures](https://a-raja.github.io/zero-dep-sql-agent/)**
+
+* **How It Works:** Built 100% on the Python Standard Library (zero `pip`, zero Selenium) for locked corporate VDIs: synthesizes edge-case SQL CSV suites via **`grok-4.3`**, drives browser consoles over raw RFC-6455 WebSocket CDP, captures native Win32 GDI32 screenshot evidence, and compiles embedded-image `.xlsx` audit reports via pure `zipfile` + XML.
 
 ---
 
-### 🛠️ Technical Stack & Core Competencies
-
-* **AI Systems & Multimodal LLMs**: xAI Grok API (`grok-4.7`, `grok-4.3`), vLLM, Multi-GPU Batch Inference, Multimodal Vision QA, Deterministic Grounding Guardrails
-* **Backend & Mobile**: Python, FastAPI, Node.js, Express, Socket.IO, Flutter / Dart, Firebase, Raw WebSocket CDP
-* **Data & Cloud Infrastructure**: AWS Athena, Time-Series & Document Pipelines, Oracle Cloud Infrastructure (OCI ARM64 Linux), Nginx, PM2, GitHub Actions & Codemagic CI/CD
-
----
-
-### 📬 Contact & Connect
-* **Email**: [avatalarajasekhar@gmail.com](mailto:avatalarajasekhar@gmail.com)
-* **Phone**: +91 8886189710
-* **GitHub**: [github.com/A-Raja](https://github.com/A-Raja)
+### 📬 Contact & Links
+* **Email:** [avatalarajasekhar@gmail.com](mailto:avatalarajasekhar@gmail.com) &nbsp;|&nbsp; **Phone:** +91 8886189710 &nbsp;|&nbsp; **X:** [@RajaForge](https://x.com/RajaForge)
